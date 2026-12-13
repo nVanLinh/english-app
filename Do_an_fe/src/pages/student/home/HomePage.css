@@ -1,0 +1,26 @@
+/* HomePage Specific Styles - Chỉ giữ những gì thực sự cần thiết */
+
+/* Carousel Custom Styles - Sử dụng trong component */
+.course-carousel .ant-carousel .slick-dots {
+  bottom: -50px;
+}
+
+.course-carousel .ant-carousel .slick-dots li button {
+  background: #d1d5db;
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+}
+
+.course-carousel .ant-carousel .slick-dots li.slick-active button {
+  background: #2563eb;
+}
+
+.testimonial-carousel .ant-carousel .slick-dots {
+  bottom: -40px;
+}
+
+/* Animation delay - Sử dụng trong component */
+.animation-delay-2000 {
+  animation-delay: 2s;
+}

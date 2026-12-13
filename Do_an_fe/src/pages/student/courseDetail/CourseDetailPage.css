@@ -1,0 +1,19 @@
+/* CourseDetailPage Specific Styles - Chỉ class thực sự được sử dụng */
+
+.course-detail-layout {
+  background: white;
+}
+
+.course-detail-content {
+  min-height: 100vh;
+}
+
+.course-header {
+  padding-top: 2.5rem;
+  padding-bottom: 9rem;
+}
+
+.course-content-section {
+  background: white;
+  margin-top: 2rem;
+}
